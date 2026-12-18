@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="An opening door, illustrating to open">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- door frame -->
+  <rect x="140" y="70" width="120" height="150" fill="none" stroke="#1a2332" stroke-width="5"/>
+  <!-- open door -->
+  <path d="M140 70 L224 96 L224 194 L140 220 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- handle -->
+  <circle cx="206" cy="146" r="6" fill="#1a2332"/>
+  <!-- arrow -->
+  <path d="M262 146 l-24 -12 l0 24 Z" fill="#b23a2e"/>
+  <line x1="264" y1="146" x2="300" y2="146" stroke="#b23a2e" stroke-width="4" stroke-linecap="round"/>
+</svg>

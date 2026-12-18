@@ -1,0 +1,77 @@
+{
+  "$ref": "#/definitions/vocabulary",
+  "definitions": {
+    "vocabulary": {
+      "type": "object",
+      "properties": {
+        "word": {
+          "type": "string"
+        },
+        "pinyin": {
+          "type": "string"
+        },
+        "meaning": {
+          "type": "string"
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "HSK 1",
+            "HSK 2",
+            "HSK 3",
+            "HSK 4",
+            "HSK 5",
+            "HSK 6"
+          ]
+        },
+        "pos": {
+          "type": "string",
+          "default": "Wort"
+        },
+        "topic": {
+          "type": "string",
+          "default": "Allgemein"
+        },
+        "example": {
+          "type": "string"
+        },
+        "exampleTranslation": {
+          "type": "string"
+        },
+        "imageAlt": {
+          "type": "string"
+        },
+        "publishedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "integer",
+              "format": "unix-time"
+            }
+          ]
+        },
+        "$schema": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "word",
+        "pinyin",
+        "meaning",
+        "level",
+        "example",
+        "exampleTranslation",
+        "publishedAt"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

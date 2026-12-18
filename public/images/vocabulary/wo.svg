@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A person pointing to themselves, illustrating I or me">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- person -->
+  <circle cx="200" cy="110" r="34" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M166 106 q34 -52 68 0 Z" fill="#1a2332"/>
+  <path d="M156 220 q0 -82 44 -82 q44 0 44 82 Z" fill="#b23a2e"/>
+  <circle cx="188" cy="112" r="4" fill="#1a2332"/>
+  <circle cx="212" cy="112" r="4" fill="#1a2332"/>
+  <path d="M190 126 q10 8 20 0" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- pointing hand to self -->
+  <path d="M258 150 L214 168" stroke="#f6d7c4" stroke-width="14" stroke-linecap="round"/>
+  <path d="M258 150 L214 168" stroke="#1a2332" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+</svg>

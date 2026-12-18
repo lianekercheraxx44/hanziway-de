@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Two green mountain peaks with gold snowy caps under a small sun">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <circle cx="296" cy="70" r="20" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <path d="M80 200 L166 78 L252 200 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M138 116 L166 78 L194 116 L178 110 L166 122 L154 110 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M186 200 L258 106 L330 200 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M238 138 L258 106 L278 138 L266 132 L258 142 L250 132 Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M64 204 h272" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+</svg>

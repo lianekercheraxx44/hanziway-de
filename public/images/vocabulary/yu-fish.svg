@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A blue fish swimming with bubbles">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- tail -->
+  <path d="M262 130 L300 100 L296 160 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- body -->
+  <path d="M138 130 q40 -46 124 0 q-40 46 -124 0 Z" fill="#6aa9c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- fin -->
+  <path d="M186 104 q14 -24 34 -6 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="3"/>
+  <!-- eye -->
+  <circle cx="166" cy="126" r="5" fill="#1a2332"/>
+  <!-- bubbles -->
+  <circle cx="120" cy="96" r="6" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="108" cy="78" r="4" fill="none" stroke="#ffffff" stroke-width="3"/>
+</svg>

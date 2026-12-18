@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Two friends standing together, smiling">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- left person -->
+  <circle cx="150" cy="112" r="30" fill="#f6d7c4" stroke="#1a2332" stroke-width="3.5"/>
+  <path d="M120 106 q30 -46 60 0 q-4 -32 -30 -32 q-26 0 -30 32 Z" fill="#1a2332"/>
+  <path d="M108 210 q0 -62 42 -62 q42 0 42 62 Z" fill="#b23a2e"/>
+  <circle cx="140" cy="112" r="3" fill="#1a2332"/>
+  <circle cx="160" cy="112" r="3" fill="#1a2332"/>
+  <path d="M140 124 q10 9 20 0" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- right person -->
+  <circle cx="250" cy="112" r="30" fill="#f6d7c4" stroke="#1a2332" stroke-width="3.5"/>
+  <path d="M220 108 q30 -40 60 0 l0 -6 q-30 -34 -60 0 Z" fill="#5a3a22"/>
+  <path d="M208 210 q0 -62 42 -62 q42 0 42 62 Z" fill="#2f7d6e"/>
+  <circle cx="240" cy="112" r="3" fill="#1a2332"/>
+  <circle cx="260" cy="112" r="3" fill="#1a2332"/>
+  <path d="M240 124 q10 9 20 0" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- joined arms -->
+  <path d="M178 168 q22 -14 44 0" fill="none" stroke="#f6d7c4" stroke-width="12" stroke-linecap="round"/>
+  <path d="M178 168 q22 -14 44 0" fill="none" stroke="#1a2332" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+  <!-- little heart -->
+  <path d="M200 40 c-6 -9 -20 -5 -20 6 c0 8 13 15 20 21 c7 -6 20 -13 20 -21 c0 -11 -14 -15 -20 -6 Z" fill="#b23a2e"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Circular arrows around a small alarm clock, symbolising a repeated habit">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <path d="M120 118 a82 82 0 0 1 142 -46" fill="none" stroke="#2f7d6e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M262 72 l0 -22 l-22 8 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M280 142 a82 82 0 0 1 -142 46" fill="none" stroke="#b23a2e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M138 188 l0 22 l22 -8 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="200" cy="130" r="38" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M184 130 l12 12 22 -26" fill="none" stroke="#1a2332" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

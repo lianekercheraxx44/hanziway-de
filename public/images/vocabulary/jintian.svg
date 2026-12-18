@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A calendar page marked with today">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- calendar -->
+  <rect x="140" y="78" width="120" height="140" rx="6" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <rect x="140" y="78" width="120" height="30" fill="#b23a2e"/>
+  <line x1="168" y1="78" x2="168" y2="56" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <line x1="232" y1="78" x2="232" y2="56" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <!-- today highlight -->
+  <rect x="180" y="140" width="40" height="40" rx="4" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <text x="200" y="168" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1a2332" text-anchor="middle">今</text>
+</svg>

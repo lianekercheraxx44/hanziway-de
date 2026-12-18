@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const items = (await getCollection('grammar'))
+  .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
+---
+
+<BaseLayout
+  title="Chinesische Grammatik einfach erklärt"
+  description="Klare, originale Erklärungen chinesischer Grammatik nach HSK-Stufe, mit Mustern und Beispielsätzen — auf Deutsch."
+>
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">So funktioniert's</span>
+      <h1>Chinesische Grammatik</h1>
+      <p>Chinesische Grammatik ist regelmäßiger, als viele Lernende erwarten. Diese Anleitungen erklären jeweils einen Punkt, mit Mustern, die du sofort anwenden kannst.</p>
+    </div>
+    <section class="block">
+      {items.length === 0 ? (
+        <p class="empty-note">Noch keine Grammatik-Anleitungen veröffentlicht. Täglich kommen neue Erklärungen hinzu.</p>
+      ) : (
+        <div class="grid grid-2">
+          {items.map((g) => (
+            <a class="card" href={`/grammatik/${g.id}/`}>
+              <div class="meta">{g.data.level}</div>
+              <h3>{g.data.title}</h3>
+              <p>{g.data.summary}</p>
+              <p class="hanzi" style="color:var(--jade);font-size:0.95rem;margin-top:0.6rem;">{g.data.pattern}</p>
+            </a>
+          ))}
+        </div>
+      )}
+    </section>
+  </div>
+</BaseLayout>

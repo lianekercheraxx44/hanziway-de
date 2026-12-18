@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { hskLevels } from '../../data/hsk';
+---
+
+<BaseLayout
+  title="HSK-Stufen erklärt"
+  description="Ein klarer Leitfaden zu allen sechs HSK-Stufen — Wortanzahl, was du auf jeder Stufe kannst und worauf du dich konzentrieren solltest."
+>
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">Fahrplan</span>
+      <h1>HSK-Stufen, einfach erklärt</h1>
+      <p>Der HSK (Hanyu Shuiping Kaoshi) ist ein Rahmen zur Einstufung chinesischer Sprachkenntnisse. Hier erfährst du in klaren Worten, was jede Stufe bedeutet, damit du deinen Startpunkt findest.</p>
+    </div>
+
+    <section class="block">
+      <div class="grid grid-2">
+        {hskLevels.map((l) => (
+          <a class="card" href={`/hsk/${l.level}/`}>
+            <div class="meta">{l.words} Wörter · {l.cumulative} kumuliert</div>
+            <h3>{l.name} — {l.tagline}</h3>
+            <p>{l.description}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="block" style="border-top:1px solid var(--line);">
+      <h2>Hinweis zu unserem Ansatz</h2>
+      <p class="muted">HanziWay ist eine unabhängige Lernressource. Wir nutzen die HSK-Stufen als Ordnungsrahmen und schreiben alle Erklärungen, Beispiele und Lesetexte selbst. Wir sind nicht mit einem offiziellen Prüfungsgremium verbunden und geben keine vergangenen Prüfungsbögen wieder.</p>
+    </section>
+  </div>
+</BaseLayout>

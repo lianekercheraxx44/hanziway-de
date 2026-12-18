@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A cup of tea with steam and a tea leaf">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- steam -->
+  <path d="M186 74 q-8 -14 0 -26" fill="none" stroke="#c9d2d6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M214 74 q8 -14 0 -26" fill="none" stroke="#c9d2d6" stroke-width="4" stroke-linecap="round"/>
+  <!-- cup -->
+  <path d="M158 96 L166 172 Q200 184 234 172 L242 96 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M162 110 L168 168 Q200 178 232 168 L238 110 Z" fill="#b98a4e"/>
+  <ellipse cx="200" cy="96" rx="42" ry="9" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <!-- saucer -->
+  <ellipse cx="200" cy="196" rx="52" ry="9" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <!-- leaf -->
+  <path d="M250 60 q18 -4 14 14 q-16 4 -14 -14 Z" fill="#2f7d6e"/>
+</svg>

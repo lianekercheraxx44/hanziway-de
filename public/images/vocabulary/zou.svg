@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A walking figure with moving legs">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- head -->
+  <circle cx="180" cy="86" r="26" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <!-- body -->
+  <line x1="180" y1="112" x2="188" y2="168" stroke="#b23a2e" stroke-width="12" stroke-linecap="round"/>
+  <!-- arms -->
+  <line x1="182" y1="126" x2="146" y2="150" stroke="#f6d7c4" stroke-width="9" stroke-linecap="round"/>
+  <line x1="182" y1="126" x2="222" y2="112" stroke="#f6d7c4" stroke-width="9" stroke-linecap="round"/>
+  <!-- legs walking -->
+  <line x1="188" y1="166" x2="156" y2="212" stroke="#1a2332" stroke-width="10" stroke-linecap="round"/>
+  <line x1="188" y1="166" x2="224" y2="204" stroke="#1a2332" stroke-width="10" stroke-linecap="round"/>
+  <!-- motion lines -->
+  <g stroke="#c9d2d6" stroke-width="4" stroke-linecap="round">
+    <line x1="96" y1="120" x2="124" y2="120"/>
+    <line x1="88" y1="140" x2="116" y2="140"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A carton of milk with a cow pattern">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- carton -->
+  <path d="M168 96 L232 96 L232 196 L168 196 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M168 96 L200 68 L232 96 Z" fill="#dbe6ec" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M200 68 L200 58" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- cow spot -->
+  <ellipse cx="188" cy="140" rx="10" ry="8" fill="#1a2332"/>
+  <ellipse cx="214" cy="158" rx="8" ry="6" fill="#1a2332"/>
+  <!-- wave -->
+  <path d="M172 178 q14 -8 28 0 q14 8 28 0" fill="none" stroke="#b23a2e" stroke-width="3.5"/>
+</svg>

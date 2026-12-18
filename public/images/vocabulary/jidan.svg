@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A fried egg with a bright yolk">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- egg white -->
+  <path d="M200 92 c40 0 78 22 78 54 c0 34 -34 44 -78 44 c-44 0 -78 -10 -78 -44 c0 -32 38 -54 78 -54 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <!-- yolk -->
+  <circle cx="200" cy="146" r="28" fill="#f6c445" stroke="#c08a2e" stroke-width="3"/>
+  <circle cx="192" cy="138" r="7" fill="#ffffff" opacity="0.6"/>
+</svg>

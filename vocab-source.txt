@@ -1,0 +1,72 @@
+bab|爸爸|bà ba|HSK 1|我爸爸是老师。|Family
+bai|白|bái|HSK 1|白云在天上。|Colours
+bi|笔|bǐ|HSK 1|我用笔写字。|Objects
+cha|茶|chá|HSK 1|我喝茶。|Food & drink
+che|车|chē|HSK 1|我坐车去。|Transport
+chi|吃|chī|HSK 1|我早上吃面包。|Food
+dianhua|电话|diàn huà|HSK 2|我给妈妈打电话。|Communication
+diannao|电脑|diàn nǎo|HSK 2|我用电脑写邮件。|Technology
+ganjing|干净|gān jìng|HSK 3|房间很干净。|Daily life
+gongzuo|工作|gōng zuò|HSK 2|我的工作很有意思。|Work & study
+gou|狗|gǒu|HSK 1|我有一只狗。|Animals
+gui|贵|guì|HSK 2|这个包太贵了。|Shopping
+hai|海|hǎi|HSK 2|我喜欢去海边。|Nature
+hei|黑|hēi|HSK 1|我有黑猫。|Colours
+he|喝|hē|HSK 1|我喝水。|Actions
+hong|红|hóng|HSK 1|我喜欢红色。|Colours
+huanjing|环境|huán jìng|HSK 4|这里的学习环境很好。|Nature & society
+huo|火|huǒ|HSK 1|火很大。|Nature
+jia|家|jiā|HSK 1|我回家。|Family
+jidan|鸡蛋|jī dàn|HSK 1|我吃鸡蛋。|Food & drink
+jingyan|经验|jīng yàn|HSK 4|他有很多教学经验。|Work & study
+jintian|今天|jīn tiān|HSK 1|今天星期一。|Time
+jueding|决定|jué dìng|HSK 3|我决定学中文。|Daily life
+kai|开|kāi|HSK 1|请开门。|Actions
+kan|看|kàn|HSK 1|我看书。|Actions
+leng|冷|lěng|HSK 1|今天很冷。|Weather
+ma-horse|马|mǎ|HSK 1|我会骑马。|Animals
+mai|买|mǎi|HSK 1|我买一本书。|Actions
+mama|妈妈|mā ma|HSK 1|我妈妈做饭。|Family
+mao|猫|māo|HSK 1|我有一只猫。|Animals
+mianbao|面包|miàn bāo|HSK 1|我早上吃面包。|Food & drink
+mifan|米饭|mǐ fàn|HSK 1|我吃米饭。|Food & drink
+mingtian|明天|míng tiān|HSK 1|明天见。|Time
+niunai|牛奶|niú nǎi|HSK 1|我喝牛奶。|Food & drink
+ni|你|nǐ|HSK 1|你好吗？|People
+pengyou|朋友|péng you|HSK 1|这是我的朋友。|People
+pianyi|便宜|pián yi|HSK 2|这件衣服很便宜。|Shopping
+pingguo|苹果|píng guǒ|HSK 1|我吃苹果。|Food & drink
+qiao|桥|qiáo|HSK 4|桥下有一条河。|Places
+re|热|rè|HSK 1|今天很热。|Weather
+rili|日历|rì lì|HSK 3|请看日历。|Time
+shan|山|shān|HSK 1|那座山很高。|Nature
+shihou|时候|shí hou|HSK 2|你什么时候来？|Time
+shijian|时间|shí jiān|HSK 2|我没有时间。|Time
+shouji|手机|shǒu jī|HSK 1|我的手机坏了。|Objects
+shou|手|shǒu|HSK 1|我的手很大。|Body
+shui|水|shuǐ|HSK 1|我喝水。|Food & drink
+shuo|说|shuō|HSK 1|我会说中文。|Actions
+shu|书|shū|HSK 1|我看书。|Objects
+tianqi|天气|tiān qì|HSK 1|今天天气很好。|Weather
+ting|听|tīng|HSK 1|我喜欢听音乐。|Actions
+tou|头|tóu|HSK 1|我的头很痛。|Body
+wanshang|晚上|wǎn shang|HSK 1|我晚上看书。|Time
+wo|我|wǒ|HSK 1|我叫李明。|People
+xiguan|习惯|xí guàn|HSK 3|我习惯早上喝茶。|Daily life
+xihuan|喜欢|xǐ huan|HSK 2|我喜欢听音乐。|Feelings
+xingli|行李|xíng li|HSK 3|我的行李在车上。|Travel
+xing|星|xīng|HSK 2|天上有星星。|Nature
+xuexiao|学校|xué xiào|HSK 1|我去学校。|Places
+xuexi|学习|xué xí|HSK 1|我每天学习中文。|Study
+xue|雪|xuě|HSK 1|冬天会下雪。|Weather
+yan|眼睛|yǎn jing|HSK 1|我的眼睛很大。|Body
+yiyuan|医院|yī yuàn|HSK 1|我去医院。|Places
+yu-fish|鱼|yú|HSK 1|我吃鱼。|Animals
+yu-rain|雨|yǔ|HSK 1|今天下雨。|Weather
+zaoshang|早上|zǎo shang|HSK 1|我早上喝咖啡。|Time
+zhidao|知道|zhī dào|HSK 2|我不知道他的名字。|Communication
+zhongyao|重要|zhòng yào|HSK 3|中文对我很重要。|General
+zou|走|zǒu|HSK 1|我走路去学校。|Actions
+zui|嘴|zuǐ|HSK 1|张开嘴。|Body
+zuotian|昨天|zuó tiān|HSK 1|我昨天很忙。|Time
+zuo|坐|zuò|HSK 1|请坐。|Actions

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Green hills, a tree and a warm sun representing the natural environment">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <circle cx="292" cy="72" r="24" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M96 194 q52 -76 104 0 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M180 194 q60 -88 120 0 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M106 198 h188" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <path d="M140 194 v-52" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="140" cy="122" r="30" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="118" cy="138" r="20" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="162" cy="138" r="20" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+</svg>

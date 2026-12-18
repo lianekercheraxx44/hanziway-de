@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A sparkling clean window pane with a small cloth and water drops">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <rect x="116" y="56" width="168" height="150" rx="8" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <path d="M200 56 v150 M116 132 h168" stroke="#1a2332" stroke-width="4"/>
+  <path d="M134 76 l32 0 M134 92 l22 0" stroke="#f4f1ea" stroke-width="5" stroke-linecap="round"/>
+  <path d="M322 74 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6 Z" fill="#f6c445" stroke="#1a2332" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M92 178 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z" fill="#f6c445" stroke="#1a2332" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M262 206 q20 -18 40 0 q-20 18 -40 0 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+</svg>

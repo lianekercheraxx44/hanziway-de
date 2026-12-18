@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A car in side view">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- car body -->
+  <path d="M118 152 L136 116 L262 116 L282 152 L282 184 L118 184 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- windows -->
+  <path d="M148 122 L176 122 L176 148 L138 148 Z" fill="#7fb8d6"/>
+  <path d="M186 122 L252 122 L266 148 L186 148 Z" fill="#7fb8d6"/>
+  <!-- wheels -->
+  <circle cx="156" cy="184" r="18" fill="#1a2332"/>
+  <circle cx="156" cy="184" r="7" fill="#c9d2d6"/>
+  <circle cx="244" cy="184" r="18" fill="#1a2332"/>
+  <circle cx="244" cy="184" r="7" fill="#c9d2d6"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A red colour swatch with a brush">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- swatch -->
+  <rect x="130" y="80" width="140" height="120" rx="10" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <!-- shine -->
+  <path d="M150 100 l30 0 -30 40 Z" fill="#ffffff" opacity="0.25"/>
+  <!-- brush -->
+  <g transform="rotate(35 250 180)">
+    <rect x="244" y="120" width="12" height="80" fill="#c08a2e"/>
+    <path d="M244 200 q6 30 12 0 Z" fill="#b23a2e"/>
+  </g>
+</svg>

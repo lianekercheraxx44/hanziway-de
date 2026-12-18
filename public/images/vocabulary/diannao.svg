@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A desktop computer with monitor, keyboard and mouse">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <rect x="110" y="60" width="180" height="112" rx="8" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <rect x="122" y="72" width="156" height="88" rx="4" fill="#f4f1ea"/>
+  <path d="M124 140 l30 -30 26 22 34 -38 62 46" fill="none" stroke="#2f7d6e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188 172 h24 l8 18 h-40 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="140" y="190" width="120" height="20" rx="6" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <rect x="272" y="190" width="22" height="32" rx="11" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+</svg>

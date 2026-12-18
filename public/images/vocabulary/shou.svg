@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="An open hand with five fingers">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- palm -->
+  <path d="M164 210 q-16 -50 6 -74 l6 -44 q4 -10 12 0 l4 40 l4 -54 q2 -10 12 0 l0 54 l8 -44 q4 -10 12 0 l-2 48 l10 -30 q4 -10 12 0 l-8 60 q-2 44 -30 44 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- thumb -->
+  <path d="M164 150 q-24 -6 -26 -24 q0 -10 10 -8 q14 4 22 20" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+</svg>

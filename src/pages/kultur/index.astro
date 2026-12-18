@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const items = (await getCollection('culture'))
+  .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
+---
+
+<BaseLayout
+  title="Chinesische Kultur für Lernende"
+  description="Kurze, originale Notizen zur chinesischen Kultur, zu Bräuchen und zum Alltag — Hintergründe, die die Sprache verständlich machen. Auf Deutsch."
+>
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">Über die Wörter hinaus</span>
+      <h1>Kultur-Notizen</h1>
+      <p>Sprache und Kultur gehören zusammen. Diese kurzen Notizen erklären die Ideen und Gewohnheiten hinter dem alltäglichen Chinesisch.</p>
+    </div>
+    <section class="block">
+      {items.length === 0 ? (
+        <p class="empty-note">Noch keine Kultur-Notizen veröffentlicht. Täglich kommen neue Artikel hinzu.</p>
+      ) : (
+        <div class="grid grid-3">
+          {items.map((c) => (
+            <a class="card" href={`/kultur/${c.id}/`}>
+              <div class="meta">{c.data.category}</div>
+              <h3>{c.data.title}</h3>
+              <p>{c.data.summary}</p>
+            </a>
+          ))}
+        </div>
+      )}
+    </section>
+  </div>
+</BaseLayout>

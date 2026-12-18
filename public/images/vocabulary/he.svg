@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A person drinking from a cup">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- face side -->
+  <path d="M120 90 q40 -40 90 -10 l0 90 q-40 30 -90 -10 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="150" cy="120" r="4" fill="#1a2332"/>
+  <!-- mouth -->
+  <ellipse cx="196" cy="150" rx="10" ry="7" fill="#b23a2e"/>
+  <!-- cup tilted -->
+  <g transform="rotate(-25 250 140)">
+    <path d="M228 108 L272 108 L268 168 L232 168 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M230 130 L270 130 L268 166 L232 166 Z" fill="#7fb8d6"/>
+  </g>
+  <!-- drop -->
+  <path d="M212 158 c-6 10 -8 14 -8 18 a8 8 0 0 0 16 0 c0 -4 -2 -8 -8 -18 Z" fill="#b23a2e"/>
+</svg>

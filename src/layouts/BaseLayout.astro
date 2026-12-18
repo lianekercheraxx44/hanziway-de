@@ -1,0 +1,145 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  type?: 'website' | 'article';
+  publishedAt?: Date;
+  ogImage?: string;
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description,
+  canonical,
+  type = 'website',
+  publishedAt,
+  ogImage = '/og-default.svg',
+  noindex = false,
+} = Astro.props;
+
+const SITE = 'https://de.learnchinese.com.de';
+const canonicalUrl = canonical ?? new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
+const fullTitle = title.includes('HanziWay') ? title : `${title} | HanziWay`;
+const ogImageUrl = new URL(ogImage, Astro.site ?? SITE).href;
+
+const sectionLabels: Record<string, string> = {
+  hsk: 'HSK-Stufen',
+  vokabeln: 'Chinesische Vokabeln',
+  grammatik: 'Chinesische Grammatik',
+  lesen: 'Chinesisch lesen',
+  kultur: 'Kultur-Notizen',
+  uebungen: 'Übungen',
+  'ueber-uns': 'Über uns',
+};
+
+function labelFor(seg: string): string {
+  if (/^\d$/.test(seg)) return `HSK ${seg}`;
+  return sectionLabels[seg] ?? seg.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+const segments = Astro.url.pathname.split('/').filter(Boolean);
+const crumbs = [{ name: 'Startseite', url: `${SITE}/` }];
+let acc = '';
+for (const seg of segments) {
+  acc += `/${seg}`;
+  crumbs.push({ name: labelFor(seg), url: `${SITE}${acc}/` });
+}
+const hasBreadcrumbs = segments.length > 0;
+
+const graph: any[] = [
+  {
+    '@type': 'WebSite',
+    '@id': `${SITE}/#website`,
+    name: 'HanziWay',
+    alternateName: 'HanziWay Chinesisch lernen auf Deutsch',
+    url: SITE,
+    description: 'Kostenlose Lernmaterialien zu Chinesisch und HSK: Vokabeln, Grammatik, Lesetexte, Kultur und Übungen — auf Deutsch erklärt.',
+    inLanguage: 'de',
+    publisher: { '@id': `${SITE}/#organization` },
+  },
+  {
+    '@type': 'Organization',
+    '@id': `${SITE}/#organization`,
+    name: 'HanziWay',
+    url: SITE,
+    description: 'Unabhängige Website zum Chinesischlernen mit originalen, am HSK ausgerichteten Lernmaterialien auf Deutsch.',
+  },
+];
+
+if (hasBreadcrumbs) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    '@id': `${canonicalUrl}#breadcrumb`,
+    itemListElement: crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      item: c.url,
+    })),
+  });
+}
+
+if (type === 'article') {
+  graph.push({
+    '@type': 'Article',
+    '@id': `${canonicalUrl}#article`,
+    headline: title,
+    url: canonicalUrl,
+    mainEntityOfPage: canonicalUrl,
+    inLanguage: 'de',
+    ...(publishedAt
+      ? {
+          datePublished: publishedAt.toISOString(),
+          dateModified: publishedAt.toISOString(),
+        }
+      : {}),
+    author: { '@id': `${SITE}/#organization` },
+    publisher: { '@id': `${SITE}/#organization` },
+    image: ogImageUrl,
+  });
+}
+
+const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-image-preview:large'} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" hreflang="de" href={canonicalUrl} />
+    <link rel="alternate" hreflang="en" href={String(canonicalUrl).replace('https://de.learnchinese.com.de', 'https://learnchinese.com.de').replace(/\/(vokabeln|grammatik|lesen|kultur|uebungen|ueber-uns)\//, (m: string, s: string) => `/${{ vokabeln: 'vocabulary', grammatik: 'grammar', lesen: 'reading', kultur: 'culture', uebungen: 'practice', 'ueber-uns': 'about' }[s] || s}/`)} />
+    <link rel="alternate" hreflang="x-default" href={String(canonicalUrl).replace('https://de.learnchinese.com.de', 'https://learnchinese.com.de')} />
+    <meta property="og:type" content={type === 'article' ? 'article' : 'website'} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="HanziWay" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <Header />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

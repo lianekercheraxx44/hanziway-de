@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A bowl of rice with chopsticks, representing eating">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="132" r="96" fill="#eef1e6"/>
+  <!-- steam -->
+  <path d="M170 92 q-10 -16 0 -30 q10 -14 0 -26" fill="none" stroke="#c9d2d6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 86 q-10 -16 0 -30 q10 -14 0 -26" fill="none" stroke="#c9d2d6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M230 92 q-10 -16 0 -30 q10 -14 0 -26" fill="none" stroke="#c9d2d6" stroke-width="4" stroke-linecap="round"/>
+  <!-- bowl -->
+  <path d="M130 118 q70 -8 140 0 q-8 78 -70 78 q-62 0 -70 -78 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M126 118 q74 -12 148 0" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <path d="M146 140 q54 -6 108 0" fill="none" stroke="#b23a2e" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  <!-- rice top -->
+  <path d="M134 118 q66 -20 132 0 q-66 12 -132 0 Z" fill="#f6d7c4"/>
+  <!-- chopsticks -->
+  <g transform="rotate(18 250 90)">
+    <rect x="250" y="34" width="6" height="96" rx="3" fill="#b23a2e"/>
+    <rect x="264" y="34" width="6" height="96" rx="3" fill="#b23a2e"/>
+  </g>
+  <!-- foot -->
+  <rect x="176" y="196" width="48" height="9" rx="4" fill="#1a2332"/>
+</svg>

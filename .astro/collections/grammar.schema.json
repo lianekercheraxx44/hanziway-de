@@ -1,0 +1,58 @@
+{
+  "$ref": "#/definitions/grammar",
+  "definitions": {
+    "grammar": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "HSK 1",
+            "HSK 2",
+            "HSK 3",
+            "HSK 4",
+            "HSK 5",
+            "HSK 6"
+          ]
+        },
+        "pattern": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "publishedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "integer",
+              "format": "unix-time"
+            }
+          ]
+        },
+        "$schema": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "level",
+        "pattern",
+        "summary",
+        "publishedAt"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

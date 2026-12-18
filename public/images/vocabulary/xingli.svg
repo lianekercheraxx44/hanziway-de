@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A blue suitcase with a handle and small wheels, representing luggage">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <path d="M172 84 v-14 q0 -10 10 -10 h36 q10 0 10 10 v14" fill="none" stroke="#1a2332" stroke-width="5"/>
+  <rect x="112" y="84" width="176" height="132" rx="16" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <path d="M112 128 h176 M112 176 h176" stroke="#1a2332" stroke-width="4"/>
+  <rect x="186" y="122" width="28" height="14" rx="4" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="148" cy="224" r="12" fill="#1a2332"/>
+  <circle cx="252" cy="224" r="12" fill="#1a2332"/>
+</svg>

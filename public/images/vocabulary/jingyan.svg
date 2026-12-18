@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A stack of books with a small medal, representing gained experience">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <rect x="112" y="166" width="176" height="30" rx="6" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <rect x="122" y="136" width="156" height="30" rx="6" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="106" y="106" width="188" height="30" rx="6" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M268 84 l14 30 34 4 -25 23 6 34 -29 -16 -29 16 6 -34 -25 -23 34 -4 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M128 196 h144" stroke="#f4f1ea" stroke-width="3"/>
+</svg>

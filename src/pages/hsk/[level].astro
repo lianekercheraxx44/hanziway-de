@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { hskLevels, type HskLevel } from '../../data/hsk';
+import { getCollection } from 'astro:content';
+
+export function getStaticPaths() {
+  return hskLevels.map((level) => ({ params: { level: String(level.level) }, props: { level } }));
+}
+
+interface Props { level: HskLevel }
+const { level } = Astro.props;
+
+const allVocab = await getCollection('vocabulary');
+const allGrammar = await getCollection('grammar');
+const allReading = await getCollection('reading');
+
+const levelName = `HSK ${level.level}`;
+const vocab = allVocab.filter((v) => v.data.level === levelName);
+const grammar = allGrammar.filter((g) => g.data.level === levelName);
+const readings = allReading.filter((r) => r.data.level === levelName);
+---
+
+<BaseLayout
+  title={`${level.name} — ${level.tagline}`}
+  description={`${level.description} Entdecke HanziWays originale ${level.name}-Materialien: Vokabeln, Grammatik und Lesetexte, auf Deutsch erklärt.`}
+>
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">Chinesisch-Niveau-Leitfaden</span>
+      <h1>{level.name}: {level.tagline}</h1>
+      <p>{level.description}</p>
+    </div>
+
+    <section class="block">
+      <div class="grid grid-4">
+        <div class="card"><div class="meta">Neue Wörter</div><h3>{level.words}</h3><p>Wörter auf dieser Stufe</p></div>
+        <div class="card"><div class="meta">Kumuliert</div><h3>{level.cumulative}</h3><p>Wörter nach Abschluss</p></div>
+        <div class="card"><div class="meta">Schwerpunkt</div><h3 style="font-size:1rem;">{level.focus}</h3></div>
+        <div class="card"><div class="meta">Nächster Schritt</div><h3>{level.level < 6 ? `HSK ${level.level + 1}` : 'Fließend'}</h3><p>{level.level < 6 ? 'Weiterbauen' : 'Weiterlesen'}</p></div>
+      </div>
+    </section>
+
+    <section class="block" style="border-top:1px solid var(--line);">
+      <h2>Was du auf {level.name} kannst</h2>
+      <ul>
+        {level.skills.map((s) => <li>{s}</li>)}
+      </ul>
+    </section>
+
+    <section class="block" style="border-top:1px solid var(--line);">
+      <div class="section-head"><div><span class="eyebrow">Lernmaterial</span><h2>Materialien für {level.name}</h2></div></div>
+      <div class="grid grid-3">
+        <a class="card" href={`/vokabeln/?level=HSK+${level.level}`}><div class="meta">Vokabeln</div><h3>{vocab.length} Wörter</h3><p>Bedeutungen, Pinyin und Beispielsätze.</p></a>
+        <a class="card" href={`/grammatik/?level=HSK+${level.level}`}><div class="meta">Grammatik</div><h3>{grammar.length} Punkte</h3><p>Muster mit Beispielen erklärt.</p></a>
+        <a class="card" href={`/lesen/?level=HSK+${level.level}`}><div class="meta">Lesen</div><h3>{readings.length} Texte</h3><p>Abgestufte Lesetexte im Kontext.</p></a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

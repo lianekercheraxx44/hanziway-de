@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A smiling mouth with lips">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- lips -->
+  <path d="M134 132 q34 -26 66 0 q32 -26 66 0 q-16 44 -66 56 q-50 -12 -66 -56 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- smile opening -->
+  <path d="M156 138 q44 6 88 0 q-14 30 -44 34 q-30 -4 -44 -34 Z" fill="#7a2b22"/>
+  <!-- teeth -->
+  <path d="M164 140 q36 6 72 0 q-6 10 -36 10 q-30 0 -36 -10 Z" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A tall stack of coins with an upward arrow, illustrating something expensive">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <ellipse cx="160" cy="204" rx="52" ry="14" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="160" cy="180" rx="52" ry="14" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="160" cy="156" rx="52" ry="14" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="160" cy="132" rx="52" ry="14" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M280 190 v-96 M280 94 l-22 24 M280 94 l22 24" fill="none" stroke="#b23a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M228 206 h104" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+</svg>

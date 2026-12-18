@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A large five-pointed star with smaller stars in a night sky">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <path d="M200 40 l26 60 64 6 -48 42 14 62 -56 -32 -56 32 14 -62 -48 -42 64 -6 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M104 66 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z" fill="#b23a2e"/>
+  <path d="M310 174 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z" fill="#2f7d6e"/>
+  <circle cx="306" cy="70" r="4" fill="#c08a2e"/>
+  <circle cx="96" cy="182" r="4" fill="#c08a2e"/>
+</svg>

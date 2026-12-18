@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A round wall clock with an hourglass, illustrating a moment in time">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <circle cx="186" cy="126" r="66" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="186" cy="126" r="5" fill="#b23a2e"/>
+  <path d="M186 126 l0 -36 M186 126 l28 16" fill="none" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <path d="M186 60 v10 M252 126 h-10 M186 192 v-10 M120 126 h10" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <path d="M278 96 h34 v68 h-34 Z M282 100 q15 18 26 0 M282 160 q15 -18 26 0" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M288 112 h22 v36 h-22 Z" fill="#f6c445" stroke="#2f7d6e" stroke-width="3"/>
+</svg>

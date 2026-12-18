@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="An ear with sound waves, illustrating to listen">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- ear -->
+  <path d="M150 168 q-26 -12 -22 -54 q4 -42 42 -42 q38 0 38 42 q0 30 -22 40 q-14 6 -14 -22 q0 -18 -12 -18 q-12 0 -12 18 q0 34 22 36 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- sound waves -->
+  <g fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round">
+    <path d="M232 92 q22 38 0 76"/>
+    <path d="M252 74 q38 56 0 112"/>
+  </g>
+  <!-- music note -->
+  <path d="M272 150 l0 -40 l24 -8 l0 40" fill="none" stroke="#b23a2e" stroke-width="4"/>
+  <circle cx="266" cy="152" r="8" fill="#b23a2e"/>
+  <circle cx="290" cy="144" r="8" fill="#b23a2e"/>
+</svg>

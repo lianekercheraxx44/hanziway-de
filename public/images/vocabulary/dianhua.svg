@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A classic desk telephone with a ringing bell, illustrating the Chinese word for telephone">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <path d="M132 200 L268 200 L248 168 L152 168 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M140 112 Q200 74 260 112 L250 128 Q200 100 150 128 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="200" cy="184" r="14" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="172" cy="184" r="6" fill="#f4f1ea" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="228" cy="184" r="6" fill="#f4f1ea" stroke="#1a2332" stroke-width="3"/>
+  <path d="M120 84 q-14 -12 0 -24 M280 84 q14 -12 0 -24" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+</svg>

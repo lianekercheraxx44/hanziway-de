@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A bowl of white rice with chopsticks">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- chopsticks -->
+  <g transform="rotate(20 250 80)">
+    <rect x="248" y="40" width="6" height="90" rx="3" fill="#b23a2e"/>
+    <rect x="262" y="40" width="6" height="90" rx="3" fill="#b23a2e"/>
+  </g>
+  <!-- bowl -->
+  <path d="M136 120 q64 -8 128 0 q-10 76 -64 76 q-54 0 -64 -76 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M132 120 q68 -12 136 0" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <path d="M140 122 q60 -18 120 0 q-60 10 -120 0 Z" fill="#ffffff" stroke="#c9d2d6" stroke-width="2"/>
+  <!-- pattern -->
+  <path d="M160 150 q40 -6 80 0" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+</svg>

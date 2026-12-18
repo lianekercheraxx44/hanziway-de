@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A slice of bread with a golden crust">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- bread slice -->
+  <path d="M150 180 L150 120 q0 -48 50 -48 q50 0 50 48 L250 180 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M162 180 L162 122 q0 -36 38 -36 q38 0 38 36 L238 180 Z" fill="#fbe9d8"/>
+  <!-- toast marks -->
+  <path d="M178 132 q22 -8 44 0" fill="none" stroke="#c08a2e" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M178 150 q22 -8 44 0" fill="none" stroke="#c08a2e" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+</svg>
